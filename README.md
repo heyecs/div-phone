@@ -1,5 +1,7 @@
 # Phone
 
+![div-phone cover](./Cover.png)
+
 A phone frame React component built with Tailwind CSS classes.
 
 ## Install
@@ -14,13 +16,19 @@ npm install div-phone
 import { Phone } from 'div-phone';
 
 export const Example = () => (
-	<Phone>
+	<Phone shadow>
 		<div className="h-full w-full bg-neutral-900 text-white">
 			Your app goes here.
 		</div>
 	</Phone>
 );
 ```
+
+## Props
+
+- `children`: React content rendered inside the phone screen.
+- `shadow`: When true (default), applies the outer shadow.
+- `className`: Optional classes added to the outer wrapper.
 
 ## Tailwind setup
 
@@ -35,6 +43,9 @@ export default {
 	],
 };
 ```
+
+This component uses modern Tailwind utilities like `size-*` and arbitrary values.
+If you run into missing styles, verify you are on a recent Tailwind version.
 
 ## Publish checklist
 

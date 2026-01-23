@@ -32,7 +32,10 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "LICENSE",
+    "Cover.png"
   ],
   "sideEffects": false,
   "peerDependencies": {
@@ -49,6 +52,6 @@
     "build": "tsup",
     "dev": "tsup --watch",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "prepublishOnly": "npm run build && npm run typecheck"
+    "prepublishOnly": "pnpm run build && pnpm run typecheck"
   }
 }

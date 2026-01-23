@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 export interface PhoneProps {
-	children?: React.ReactNode;
+	children: React.ReactNode;
 	className?: string;
 	shadow?: boolean;
 }
