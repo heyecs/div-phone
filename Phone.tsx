@@ -1,76 +1,67 @@
 import * as React from 'react';
 
 export interface PhoneProps {
-	children: React.ReactNode;
+	children?: React.ReactNode;
 	className?: string;
 	shadow?: boolean;
 }
 
-const shadowBox = [
-	'-302px 491px 161px 0 rgba(17, 18, 7, 0.00)',
-	'-194px 314px 148px 0 rgba(17, 18, 7, 0.01)',
-	'-109px 177px 125px 0 rgba(17, 18, 7, 0.05)',
-	'-48px 79px 92px 0 rgba(17, 18, 7, 0.09)',
-	'-12px 20px 51px 0 rgba(17, 18, 7, 0.10)',
-].join(', ');
-
 export const Phone = ({ children, className, shadow = true }: PhoneProps) => {
 	const rootClassName = [
-		'relative isolate min-h-[880px] w-[426px] rounded-[76px] bg-gradient-to-b from-[#292826] via-[#232220] to-[#292826] py-0.5',
+		'relative isolate min-h-[880px] w-[426px] rounded-[76px] bg-linear-to-b from-[#292826] via-[#232220] to-[#292826] py-0.5',
 		'origin-top scale-[0.70] sm:scale-75 md:scale-90 lg:scale-100',
+		shadow &&
+			'shadow-[-302px_491px_161px_0_rgba(17,18,7,0.00),-194px_314px_148px_0_rgba(17,18,7,0.01),-109px_177px_125px_0_rgba(17,18,7,0.05),-48px_79px_92px_0_rgba(17,18,7,0.09),-12px_20px_51px_0_rgba(17,18,7,0.10)]',
 		className,
 	]
 		.filter(Boolean)
 		.join(' ');
 
 	return (
-		<div
-			className={rootClassName}
-			style={shadow ? { boxShadow: shadowBox } : undefined}
-		>
+		<div className={rootClassName}>
 			<div className="absolute top-px left-0 z-2 h-[calc(100%-2px)] w-full rounded-[74px] border border-neutral-100" />
 
 			{/* Tabs */}
 			{/* Top tabs */}
-			<div className="absolute top-0 right-[100px] z-1 h-1.5 w-[5px] bg-gradient-to-b from-[#F9F9F9] to-[#E4E4E3]/54" />
-			<div className="absolute top-[91px] right-px z-1 size-[5px] bg-gradient-to-r from-[#F9F9F9] to-[#E4E4E3]/54" />
-			<div className="absolute top-[91px] left-px z-1 size-[5px] bg-gradient-to-r from-[#F9F9F9] to-[#E4E4E3]/54" />
+			<div className="absolute top-0 right-[100px] z-1 h-1.5 w-[5px] bg-linear-to-b from-[#F9F9F9] to-[#E4E4E3]/54" />
+			<div className="absolute top-[91px] right-px z-1 size-[5px] bg-linear-to-r from-[#F9F9F9] to-[#E4E4E3]/54" />
+			<div className="absolute top-[91px] left-px z-1 size-[5px] bg-linear-to-r from-[#F9F9F9] to-[#E4E4E3]/54" />
 
 			{/* Bottom tabs */}
-			<div className="absolute top-[789px] left-px z-1 size-[5px] bg-gradient-to-r from-[#F9F9F9] to-[#E4E4E3]/54" />
-			<div className="absolute top-[789px] right-px z-1 size-[5px] bg-gradient-to-r from-[#F9F9F9] to-[#E4E4E3]/54" />
-			<div className="absolute bottom-0 left-[100px] z-1 h-1.5 w-[5px] bg-gradient-to-b from-[#F9F9F9] to-[#E4E4E3]/54" />
+			<div className="absolute top-[789px] left-px z-1 size-[5px] bg-linear-to-r from-[#F9F9F9] to-[#E4E4E3]/54" />
+			<div className="absolute top-[789px] right-px z-1 size-[5px] bg-linear-to-r from-[#F9F9F9] to-[#E4E4E3]/54" />
+			<div className="absolute bottom-0 left-[100px] z-1 h-1.5 w-[5px] bg-linear-to-b from-[#F9F9F9] to-[#E4E4E3]/54" />
 
 			{/* Buttons */}
 			<div className="absolute top-[172px] -left-[3px] isolate z-1 h-[32px] w-[3px] rounded-l-[1.75px] bg-[#8F8F8A]">
-				<div className="absolute top-0 left-0 z-1 h-full w-full rounded-l-[1.75px] border-l-[0.2px] border-black bg-gradient-to-r from-black/35 from-22% to-transparent" />
-				<div className="absolute top-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-gradient-to-b from-transparent via-white/75 via-12% to-transparent to-23%" />
-				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-gradient-to-t from-transparent via-white/75 via-12% to-transparent to-23%" />
-				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-gradient-to-t from-transparent via-black/25 via-25% to-transparent to-50%" />
+				<div className="absolute top-0 left-0 z-1 h-full w-full rounded-l-[1.75px] border-l-[0.2px] border-black bg-linear-to-r from-black/35 from-22% to-transparent" />
+				<div className="absolute top-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-linear-to-b from-transparent via-white/75 via-12% to-transparent to-23%" />
+				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-linear-to-t from-transparent via-white/75 via-12% to-transparent to-23%" />
+				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-linear-to-t from-transparent via-black/25 via-25% to-transparent to-50%" />
 			</div>
 
 			<div className="absolute top-[236px] -left-[3px] isolate z-1 h-[65px] w-[3px] rounded-l-[1.75px] bg-[#8F8F8A]">
-				<div className="absolute top-0 left-0 z-1 h-full w-full rounded-l-[1.75px] border-l-[0.2px] border-black bg-gradient-to-r from-black/35 from-22% to-transparent" />
-				<div className="absolute top-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-gradient-to-b from-transparent via-white/75 via-12% to-transparent to-23%" />
-				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-gradient-to-t from-transparent via-white/75 via-12% to-transparent to-23%" />
-				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-gradient-to-t from-transparent via-black/25 via-25% to-transparent to-50%" />
+				<div className="absolute top-0 left-0 z-1 h-full w-full rounded-l-[1.75px] border-l-[0.2px] border-black bg-linear-to-r from-black/35 from-22% to-transparent" />
+				<div className="absolute top-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-linear-to-b from-transparent via-white/75 via-12% to-transparent to-23%" />
+				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-linear-to-t from-transparent via-white/75 via-12% to-transparent to-23%" />
+				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-linear-to-t from-transparent via-black/25 via-25% to-transparent to-50%" />
 			</div>
 
 			<div className="absolute top-[320px] -left-[3px] isolate z-1 h-[65px] w-[3px] rounded-l-[1.75px] bg-[#8F8F8A]">
-				<div className="absolute top-0 left-0 z-1 h-full w-full rounded-l-[1.75px] border-l-[0.2px] border-black bg-gradient-to-r from-black/35 from-22% to-transparent" />
-				<div className="absolute top-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-gradient-to-b from-transparent via-white/75 via-12% to-transparent to-23%" />
-				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-gradient-to-t from-transparent via-white/75 via-12% to-transparent to-23%" />
-				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-gradient-to-t from-transparent via-black/25 via-25% to-transparent to-50%" />
+				<div className="absolute top-0 left-0 z-1 h-full w-full rounded-l-[1.75px] border-l-[0.2px] border-black bg-linear-to-r from-black/35 from-22% to-transparent" />
+				<div className="absolute top-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-linear-to-b from-transparent via-white/75 via-12% to-transparent to-23%" />
+				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-linear-to-t from-transparent via-white/75 via-12% to-transparent to-23%" />
+				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-l-[1.75px] bg-linear-to-t from-transparent via-black/25 via-25% to-transparent to-50%" />
 			</div>
 
 			<div className="absolute top-[281px] -right-[3px] isolate z-1 h-[104px] w-[3px] rounded-r-[1.75px] bg-[#8F8F8A]">
-				<div className="absolute top-0 left-0 z-1 h-full w-full rounded-r-[1.75px] border-r-[0.2px] border-black bg-gradient-to-r from-black/35 from-22% to-transparent" />
-				<div className="absolute top-0 left-0 z-0 h-full w-full rounded-r-[1.75px] bg-gradient-to-b from-transparent via-white/75 via-12% to-transparent to-23%" />
-				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-r-[1.75px] bg-gradient-to-t from-transparent via-white/75 via-12% to-transparent to-23%" />
-				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-r-[1.75px] bg-gradient-to-t from-transparent via-black/25 via-25% to-transparent to-50%" />
+				<div className="absolute top-0 left-0 z-1 h-full w-full rounded-r-[1.75px] border-r-[0.2px] border-black bg-linear-to-r from-black/35 from-22% to-transparent" />
+				<div className="absolute top-0 left-0 z-0 h-full w-full rounded-r-[1.75px] bg-linear-to-b from-transparent via-white/75 via-12% to-transparent to-23%" />
+				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-r-[1.75px] bg-linear-to-t from-transparent via-white/75 via-12% to-transparent to-23%" />
+				<div className="absolute bottom-0 left-0 z-0 h-full w-full rounded-r-[1.75px] bg-linear-to-t from-transparent via-black/25 via-25% to-transparent to-50%" />
 			</div>
 
-			<div className="absolute top-px left-px z-0 h-full w-[calc(100%-2px)] rounded-[75px] bg-gradient-to-b from-white/25 to-transparent blur-[1px]" />
+			<div className="absolute top-px left-px z-0 h-full w-[calc(100%-2px)] rounded-[75px] bg-linear-to-b from-white/25 to-transparent blur-[1px]" />
 
 			<div className="absolute top-[5px] left-[5px] z-1 flex h-[calc(100%-10px)] w-[calc(100%-10px)] flex-col items-center justify-center overflow-clip rounded-[70px] bg-black p-3">
 				<div className="relative isolate h-full w-full overflow-clip rounded-[59px]">

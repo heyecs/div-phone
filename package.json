@@ -1,6 +1,6 @@
 {
   "name": "div-phone",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "description": "Phone frame component built with Tailwind CSS.",
   "license": "MIT",
   "author": "Evan Stewart <rustler.jonquil2l@icloud.com>",
