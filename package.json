@@ -19,7 +19,7 @@
     "frame",
     "ui"
   ],
-  "homepage": "https://evanstewart.org",
+  "homepage": "https://github.com/heyecs/div-phone/",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
