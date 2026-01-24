@@ -5,6 +5,7 @@ export default defineConfig({
 	format: ['esm', 'cjs'],
 	dts: true,
 	sourcemap: true,
+	minify: true,
 	clean: true,
 	target: 'es2018',
 	external: ['react', 'react/jsx-runtime'],

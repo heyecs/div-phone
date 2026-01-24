@@ -45,11 +45,14 @@ export default {
 ```
 
 This component uses modern Tailwind utilities like `size-*` and arbitrary values.
-If you run into missing styles, verify you are on a recent Tailwind version.
+If you run into missing styles, verify you are on Tailwind CSS v4 and using `@tailwindcss/postcss` v4.
 
-## Publish checklist
+For Tailwind v4, your PostCSS config should include the Tailwind plugin:
 
-- Update `package.json` name, version, and license fields.
-- Run `npm install` and then `npm run build`.
-- Log in to npm with `npm login`.
-- Publish with `npm publish --access public`.
+```js
+export default {
+	plugins: {
+		'@tailwindcss/postcss': {},
+	},
+};
+```
