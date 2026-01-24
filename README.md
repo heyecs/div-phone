@@ -45,7 +45,7 @@ export default {
 ```
 
 This component uses modern Tailwind utilities like `size-*` and arbitrary values.
-If you run into missing styles, verify you are on Tailwind CSS v4 and using `@tailwindcss/postcss` v4.
+If you run into missing styles, verify you are on Tailwind CSS v4 and using `@tailwindcss/postcss` v4 with PostCSS v8.
 
 For Tailwind v4, your PostCSS config should include the Tailwind plugin:
 
