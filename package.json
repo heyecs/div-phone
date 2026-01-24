@@ -1,6 +1,6 @@
 {
   "name": "div-phone",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Phone frame component built with Tailwind CSS.",
   "license": "MIT",
   "author": "Evan Stewart <rustler.jonquil2l@icloud.com>",
@@ -19,7 +19,7 @@
     "frame",
     "ui"
   ],
-  "homepage": "https://github.com/heyecs/div-phone/",
+  "homepage": "https://www.evanstewart.org/projects/div-phone",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
