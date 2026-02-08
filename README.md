@@ -1,6 +1,6 @@
 # Phone
 
-![div-phone cover](./Cover.png)
+![div-phone cover](https://raw.githubusercontent.com/heyecs/div-phone/main/Cover.png)
 
 A phone frame React component built with Tailwind CSS classes.
 
