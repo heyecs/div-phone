@@ -1,2 +1,2 @@
 export { Phone } from './Phone';
-export type { PhoneProps } from './Phone';
+export type { PhoneColor, PhoneProps } from './Phone';
